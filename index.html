@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Janala</title>
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+
+    <!-- poppins google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- hind-siliguri font link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- font awesome cdn link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Daisy UI CDN Link -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- sweet alert CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .active {
+            background-color: #422AD5;
+            color: white;
+        }
+    </style>
+
+
+</head>
+
+<body class="font-[poppins]">
+    <!-- header section start -->
+    <header>
+        <!-- navbar start -->
+        <nav id="navbar" class=" border-b-1 border-[#c6bdbd] py-4 bg-white fixed top-0 right-0 left-0 z-[1000] hidden">
+            <div class="max-w-11/12 mx-auto flex items-center justify-between">
+
+                <!-- logo side -->
+                <div class="flex items-center">
+                    <span class="font-bold text-xl">English</span>
+                    <img src="assets/logo.png" alt="logo of a window">
+                    <span class="text-xl font-bold font-[hind-siliguri]">জানালা</span>
+                </div>
+
+                <!-- list items side -->
+                <ul class="flex items-center gap-5">
+                    <li
+                        class=" border border-[#422AD5] rounded-lg py-2 cursor-pointer hover:bg-[#422AD5] text-[#422AD5] hover:text-white transition duration-300 hover:shadow-lg">
+                        <a href="#FAQ" class=" px-4 font-medium"><i class="fa-solid fa-circle-question "></i> FAQ</a>
+                    </li>
+
+                    <li
+                        class=" border border-[#422AD5] rounded-lg py-2 cursor-pointer hover:bg-[#422AD5] text-[#422AD5] hover:text-white transition duration-300 hover:shadow-lg">
+                        <a href="#Vocabulary" class=" px-4 font-medium"><i class="fa-solid fa-book-open"></i> Learn</a>
+                    </li>
+
+                    <li
+                        class=" border border-[#422AD5] rounded-lg py-2 cursor-pointer hover:bg-[#422AD5] text-[#422AD5] hover:text-white transition duration-300 hover:shadow-lg">
+                        <a id="logout-btn" onclick="logOut()" href="" class="px-4 font-medium"><i
+                                class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+                </ul>
+
+            </div>
+        </nav>
+        <!-- navbar end -->
+
+        <!-- hero section start -->
+        <section id="myBanner" class="flex justify-between max-w-11/12 mx-auto items-center gap-60 mt-30">
+
+            <!-- login side -->
+            <div class="w-[50%] py-4">
+                <h1 class="font-bold text-4xl mb-6"><span class="text-blue-400">English</span> is Easy!!</h1>
+                <p class="text-base/7 font-[hind-siliguri] text-[#56565f] font-medium mb-6">আজ থেকেই আপনার ভাষা শেখার
+                    যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের <span
+                        class="font-[poppins]">Interactive Lessons</span> আপনাকে নিয়ে যাবে অন্য একটি <span
+                        class="font-[poppins]">Level</span> এ</p>
+
+                <!-- login part -->
+                <fieldset class="fieldset mb-2">
+                    <input id="myName" type="text" class="input mb-2" placeholder="Enter Your Name" />
+
+                    <input id="pin" type="password" class="input" placeholder="Enter Login Code (123456)" />
+                </fieldset>
+                <button onclick="login()" class="text-white bg-[#422AD5] rounded-md px-4 py-2 cursor-pointer">Get
+                    Started</button>
+            </div>
+
+            <!-- image or banner side -->
+            <div>
+                <img class="" src="assets/hero-student.png" alt="">
+            </div>
+
+        </section>
+        <!-- hero section end -->
+    </header>
+    <!-- header section end -->
+
+    <!-- Main Section start -->
+    <main id="main-container" class="max-w-11/12 mx-auto mt-55 hidden">
+        <!-- Vocabulary section start -->
+        <section id="Vocabulary" class="mb-30">
+            <h2 class="text-center font-bold text-3xl"><span class="text-blue-400">Let's</span> Learn Vocabularies</h2>
+            <!-- lesson buttons category -->
+            <div id="lesson-container" class="flex gap-5 justify-center mt-8 mb-10">
+
+            </div>
+            <!-- information box of lessons -->
+            <div id="level-container" class="mx-w-11/12 mx-auto bg-[#F8F8F8] rounded-3xl p-6">
+                <div id="initial-value" class="flex flex-col justify-center items-center gap-8 py-10">
+                    <p class="text-[#56565fac] text-sm font-medium font-[hind-siliguri]">আপনি এখনো কোন <span
+                            class="font-[poppins]">Lesson Select</span> করেন নি</p>
+                    <p class="font-medium text-4xl font-[hind-siliguri]">একটি <span class="font-[poppins]">Lesson
+                            Select</span> করুন</p>
+                </div>
+
+            </div>
+        </section>
+        <!-- Vocabulary section end -->
+
+        <!-- <label for="my_modal_7" class="btn">open modal</label> -->
+        <!-- Open the modal using ID.showModal() method -->
+        <!-- <button class="btn" onclick="my_modal_1.showModal()">open modal</button> -->
+        <dialog id="my_modal_1" class="modal">
+            <div class="modal-box">
+                <h3 class="text-lg font-bold">Hello!</h3>
+                <p class="py-4">text</p>
+                <div class="modal-action">
+                    <form method="dialog">
+                        <!-- if there is a button in form, it will close the modal -->
+                        <button
+                            class="btn border-none bg-[#422AD5] text-white px-4 py-2 font-medium rounded-lg text-center">Complete
+                            Learning</button>
+                    </form>
+                </div>
+            </div>
+        </dialog>
+
+        <!-- FAQ section start -->
+        <section id="FAQ" class="mb-30">
+            <h2 class="text-center font-bold text-3xl mb-8"><span class="text-blue-400">Frequently </span> Asked
+                Questions</h2>
+            <!-- q-1 -->
+            <div class="collapse collapse-plus bg-[#f8f8f8] mb-3">
+                <input type="radio" name="my-accordion-3" checked="checked" />
+                <div class="collapse-title font-semibold">1.What is the difference between var, let, and const ?</div>
+                <div class="collapse-content text-sm text-[#62748E]">var is old and should be avoided because it doesn’t
+                    follow block rules and can cause issues. let allows changes but can’t be redeclared in the same
+                    block. const is the safest because its value can’t be changed or redeclared. Both let and const
+                    follow block rules, making them better choices. Use const by default, and let if the value needs to
+                    change.</div>
+            </div>
+            <!-- q-2 -->
+            <div class="collapse collapse-plus bg-[#f8f8f8] mb-3">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title font-semibold">2.What is the difference between map(), forEach(), and
+                    filter() ?</div>
+                <div class="collapse-content text-sm text-[#62748E]">forEach() loops through an array but doesn’t return
+                    anything. map() also loops through an array but creates a new array with modified values. filter()
+                    loops through an array and creates a new array with only the values that pass a condition. Use
+                    forEach() when just running a function on each item, map() when transforming data, and filter() when
+                    selecting specific items.</div>
+            </div>
+            <!-- q-3 -->
+            <div class="collapse collapse-plus bg-[#f8f8f8] mb-3">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title font-semibold">3.Explain arrow functions and how they are different from
+                    regular functions ?</div>
+                <div class="collapse-content text-sm text-[#62748E]">Arrow functions are a shorter way to write
+                    functions using =>. They don’t have their own this and inherit it from the surrounding scope, unlike
+                    regular functions, which have their own this. Arrow functions can’t be used as constructors, while
+                    regular functions can. Use arrow functions for a simpler syntax and when you want to preserve the
+                    outer this.</div>
+            </div>
+            <!-- q-4 -->
+            <div class="collapse collapse-plus bg-[#f8f8f8] mb-3">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title font-semibold">4.How JavaScript Promises work ?</div>
+                <div class="collapse-content text-sm text-[#62748E]">A Promise in JavaScript represents an operation
+                    that will complete in the future. It can be pending, resolved (success), or rejected (error). Use
+                    .then() for success and .catch() for errors.<br>Example:<br>
+                    <pre>
+                new Promise((resolve, reject) => resolve("Done"))
+                .then(result => console.log(result))
+                .catch(error => console.log(error));
+                </pre>
+                </div>
+            </div>
+            <!-- q-5 -->
+            <div class="collapse collapse-plus bg-[#f8f8f8] mb-3">
+                <input type="radio" name="my-accordion-3" />
+                <div class="collapse-title font-semibold">5.How closures work in JavaScript ?</div>
+                <div class="collapse-content text-sm text-[#62748E]">A closure in JavaScript occurs when a function
+                    retains access to variables from its lexical scope (the scope in which it was created), even after
+                    that scope has finished executing.<br>Example:<br>
+                    <pre>
+                function outer() {
+                    let count = 0;
+                    return function inner() {
+                        count++;
+                        console.log(count);
+                    }
+                }
+                    
+                const counter = outer(); 
+                counter();
+                counter();
+                </pre>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ section end -->
+    </main>
+    <!-- Main Section end -->
+
+    <!-- footer start -->
+    <footer class=" py-20 border-t-3 border-[#ffebeb]">
+        <div class="max-w-11/12 mx-auto flex justify-between items-end">
+            <!-- left side of footer -->
+            <div>
+                <!-- logo -->
+                <div class="flex items-center mb-5">
+                    <span class="font-bold text-xl">English</span>
+                    <img src="assets/logo.png" alt="logo of a window">
+                    <span class="text-xl font-bold font-[hind-siliguri]">জানালা</span>
+                </div>
+                <!-- text -->
+                <p class="font-[hind-siliguri] mb-2 font-medium">ইংরেজি শিখুন সহজে</p>
+                <p class="text-[12px]">Providing ED-Tech Applications since 2025</p>
+            </div>
+            <!-- right side of footer -->
+            <div>
+                <p class="text-[#18181880] font-semibold">FOLLOW US</p>
+                <!-- social icons -->
+                <div class="flex gap-4 text-2xl mt-2 cursor-pointer">
+                    <a target="_blank" href="https://www.facebook.com/musfikaiqfatmomo21"><i
+                            class="fa-brands fa-facebook hover:text-blue-700"></i></a>
+                    <a target="_blank" href="https://www.youtube.com/watch?v=uzqsxeDT6Kk"><i
+                            class="fa-brands fa-youtube hover:text-red-500"></i></a>
+                    <a target="_blank" href="https://www.instagram.com/m_maymunaa?igsh=Y21kc3pkZnc3MzFh"><i
+                            class="fa-brands fa-instagram hover:text-purple-700"></i></a>
+                    <a target="_blank" href="https://github.com/musfika21"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- modal code -->
+    <!-- <input type="checkbox" id="my_modal_7" class="modal-toggle" />
+    <div class="modal" role="dialog">
+      <div class="modal-box">
+        <h3 class="text-lg font-bold">Hello!</h3>
+        <p class="py-4">This modal works with a hidden checkbox!</p>
+      </div>
+      <label class="modal-backdrop" for="my_modal_7">Close</label>
+    </div> -->
+
+    <!-- Javascript links -->
+    <script src="script/login.js"></script>
+    <script src="script/lessonNo.js"></script>
+    <script src="script/logout.js"></script>
+
+</body>
+
+</html>
